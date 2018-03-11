@@ -12,4 +12,4 @@ Once all have been installed, clone this repository using your git client:
 
 After the git clone is completed, navigate into the project directory and type: `npm install`, that command will download all the projects dependencies.
 
-Once it finishes, just type `npm start`, a browser will be open and it will reload automatically every time you make a change into the project's files.
+Once it finishes, just type `npm start`, a browser will be opened and it will reload automatically every time you make a change into the project's files.
