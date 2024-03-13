@@ -8,7 +8,7 @@ Also a few features of simde may need you to have installed python on your syste
 
 Once all have been installed, clone this repository using your git client:
 
-`git clone git@github.com:etsiiull/SIMDE.git`
+`git@github.com:SIMDE-ULL/SIMDE.git`
 
 After the git clone is completed, navigate into the project directory and type: `npm install`, that command will download all the projects dependencies.
 
